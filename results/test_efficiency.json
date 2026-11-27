@@ -1,0 +1,18 @@
+{
+  "segments": 3920,
+  "exact": {
+    "similarity_computations": 22855900,
+    "hash_projections": 0,
+    "total_dot_products": 22855900,
+    "seconds": 6.821450499992352
+  },
+  "lsh": {
+    "similarity_computations": 4234378,
+    "hash_projections": 319205440,
+    "total_dot_products": 323439818,
+    "seconds": 23.0392268000287
+  },
+  "similarity_fraction": 0.18526411123604847,
+  "baselines_seconds": 2.0372221999568865,
+  "precomputed_path_agrees": true
+}

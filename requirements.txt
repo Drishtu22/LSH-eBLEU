@@ -1,0 +1,8 @@
+datasets
+pandas
+numpy
+scipy
+sacrebleu>=2.4
+jieba
+matplotlib
+reportlab

@@ -111,6 +111,13 @@ if __name__ == "__main__":
     ]
     best = eligible.sort_values(["similarity_computations", "hash_projections"]).iloc[0]
 
+    chosen = evaluate(
+        data, segments, lambda s: counts_lsh(s, best_delta, int(best["k"]), int(best["L"]))
+    )
+    chosen["table"].assign(metric="lsh_ebleu").to_csv(
+        "results/dev_lsh_ebleu_correlations.csv", index=False
+    )
+
     selected = {
         "delta": best_delta,
         "k": int(best["k"]),

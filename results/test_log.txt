@@ -1,0 +1,43 @@
+﻿Frozen settings from WMT19: delta=0.6, k=10, L=32, seed=42
+metric   bleu   chrf  soft_exact  lsh_ebleu
+lp                                         
+avg     0.274  0.329       0.305      0.305
+de-en   0.399  0.537       0.538      0.525
+en-cs   0.322  0.335       0.349      0.348
+en-de   0.223  0.331       0.309      0.307
+en-ru   0.264  0.284       0.299      0.300
+en-zh   0.259  0.257       0.135      0.139
+ru-en   0.247  0.273       0.249      0.260
+zh-en   0.203  0.287       0.258      0.256
+               comparison    mean  ci_low  ci_high  share_at_or_below_zero
+0                    bleu  0.2737  0.2444   0.3008                     NaN
+1                    chrf  0.3288  0.2987   0.3573                     NaN
+2              soft_exact  0.3049  0.2749   0.3335                     NaN
+3               lsh_ebleu  0.3047  0.2752   0.3335                     NaN
+4        lsh_ebleu - bleu  0.0310  0.0112   0.0507                   0.000
+5        lsh_ebleu - chrf -0.0241 -0.0418  -0.0072                   0.998
+6  lsh_ebleu - soft_exact -0.0002 -0.0028   0.0024                   0.551
+   seed  pearson  kendall  similarity_computations
+0    42   0.3050   0.1766                  4234378
+1    43   0.3039   0.1762                  4376732
+2    44   0.3031   0.1757                  4395418
+3    45   0.3034   0.1762                  4293835
+4    46   0.3038   0.1753                  4365094
+{
+  "segments": 3920,
+  "exact": {
+    "similarity_computations": 22855900,
+    "hash_projections": 0,
+    "total_dot_products": 22855900,
+    "seconds": 6.821450499992352
+  },
+  "lsh": {
+    "similarity_computations": 4234378,
+    "hash_projections": 319205440,
+    "total_dot_products": 323439818,
+    "seconds": 23.0392268000287
+  },
+  "similarity_fraction": 0.18526411123604847,
+  "baselines_seconds": 2.0372221999568865,
+  "precomputed_path_agrees": true
+}
